@@ -1,0 +1,32 @@
+{
+  "search_date": "2026-11-22T11:47:00.747612",
+  "total_jobs": 2,
+  "jobs": [
+    {
+      "title": "Health Clinical Services Associate",
+      "company": "Accenture in India",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4492219271",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-11-22T11:46:05.285303",
+      "search_term": "clinical operations associate"
+    },
+    {
+      "title": "Systems Specialist",
+      "company": "GSK",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4491320153",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-11-22T11:46:11.865291",
+      "search_term": "drug safety associate"
+    }
+  ]
+}
