@@ -1,0 +1,45 @@
+{
+  "search_date": "2026-11-26T12:58:15.163136",
+  "total_jobs": 3,
+  "jobs": [
+    {
+      "title": "Sr. Associate Specialist, Product Surveillance, Digital",
+      "company": "GE HealthCare",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4492455635",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-11-26T12:57:28.372959",
+      "search_term": "drug safety associate"
+    },
+    {
+      "title": "Associate - Literature Review Advisor, Patient Safety (PS)",
+      "company": "AstraZeneca",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4494929522",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-11-26T12:57:28.372959",
+      "search_term": "drug safety associate"
+    },
+    {
+      "title": "Pharmacovigilance Services Senior Analyst",
+      "company": "Accenture in India",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4492732162",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-11-26T12:57:33.835511",
+      "search_term": "pharmacovigilance associate"
+    }
+  ]
+}
