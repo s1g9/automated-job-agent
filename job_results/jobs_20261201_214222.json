@@ -1,0 +1,71 @@
+{
+  "search_date": "2026-12-01T21:42:22.356254",
+  "total_jobs": 5,
+  "jobs": [
+    {
+      "title": "Associate - Flow Distillation",
+      "company": "Merck Life Science",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4444967096",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-01T21:41:31.604639",
+      "search_term": "pharmaceutical operations associate"
+    },
+    {
+      "title": "Health Clinical Services Associate",
+      "company": "Accenture in India",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4496320054",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-01T21:41:35.414729",
+      "search_term": "clinical operations associate"
+    },
+    {
+      "title": "Associate Clinical Data Manager - Operations",
+      "company": "Signant Health",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4488850591",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-01T21:41:35.414729",
+      "search_term": "clinical operations associate"
+    },
+    {
+      "title": "Senior Associate - Regulatory Affairs",
+      "company": "ClinChoice",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4496287496",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-01T21:41:39.897054",
+      "search_term": "drug safety associate"
+    },
+    {
+      "title": "Sr. Associate, Regulatory Operations",
+      "company": "Alcon",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4496733047",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-01T21:41:51.266751",
+      "search_term": "regulatory affairs associate"
+    }
+  ]
+}
