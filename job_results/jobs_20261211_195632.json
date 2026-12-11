@@ -1,0 +1,45 @@
+{
+  "search_date": "2026-12-11T19:56:32.495925",
+  "total_jobs": 3,
+  "jobs": [
+    {
+      "title": "Logistics Associate",
+      "company": "Beckman Coulter Life Sciences",
+      "location": "Bengaluru East, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4499181149",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-11T19:55:17.286366",
+      "search_term": "pharmaceutical operations associate"
+    },
+    {
+      "title": "Scientist, Medical Review Physician Safety",
+      "company": "ClinChoice",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4497412802",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-11T19:55:26.577353",
+      "search_term": "drug safety associate"
+    },
+    {
+      "title": "Medical Data Reviewer",
+      "company": "ICON Strategic Solutions",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4490107981",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-11T19:55:26.577353",
+      "search_term": "drug safety associate"
+    }
+  ]
+}
