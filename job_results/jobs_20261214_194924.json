@@ -1,0 +1,58 @@
+{
+  "search_date": "2026-12-14T19:49:24.256241",
+  "total_jobs": 4,
+  "jobs": [
+    {
+      "title": "Logistics Associate",
+      "company": "Beckman Coulter Life Sciences",
+      "location": "Bengaluru East, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4499181149",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-14T19:46:52.733666",
+      "search_term": "pharmaceutical operations associate"
+    },
+    {
+      "title": "Scientist, Medical Review Physician Safety",
+      "company": "ClinChoice",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4497412802",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-14T19:47:44.734508",
+      "search_term": "drug safety associate"
+    },
+    {
+      "title": "Medical Data Reviewer",
+      "company": "ICON Strategic Solutions",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4490107981",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-14T19:47:44.734508",
+      "search_term": "drug safety associate"
+    },
+    {
+      "title": "Sr. Associate- Regulatory (Food Technology)",
+      "company": "Vatatree Consulting",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4500950867",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-14T19:48:52.038408",
+      "search_term": "regulatory affairs associate"
+    }
+  ]
+}
