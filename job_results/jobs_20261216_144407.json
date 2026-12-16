@@ -1,0 +1,32 @@
+{
+  "search_date": "2026-12-16T14:44:07.725207",
+  "total_jobs": 2,
+  "jobs": [
+    {
+      "title": "Health Clinical Services New Associate",
+      "company": "Accenture in India",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4498353573",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-16T14:41:22.742961",
+      "search_term": "clinical operations associate"
+    },
+    {
+      "title": "Medical Writer - Narratives",
+      "company": "Fortrea",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4477154300",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-16T14:41:59.657170",
+      "search_term": "drug safety associate"
+    }
+  ]
+}
