@@ -1,0 +1,32 @@
+{
+  "search_date": "2026-12-19T09:31:01.312108",
+  "total_jobs": 2,
+  "jobs": [
+    {
+      "title": "Analyst - Clinical Trial Supply",
+      "company": "Merck Healthcare",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4504106827",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-19T09:29:51.326170",
+      "search_term": "pharmaceutical operations associate"
+    },
+    {
+      "title": "Associate Implementation Manager — Healthcare Deployments",
+      "company": "Augnito",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4503956994",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-19T09:29:57.944637",
+      "search_term": "clinical operations associate"
+    }
+  ]
+}
