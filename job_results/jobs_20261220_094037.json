@@ -1,0 +1,45 @@
+{
+  "search_date": "2026-12-20T09:40:37.528010",
+  "total_jobs": 3,
+  "jobs": [
+    {
+      "title": "Clinical Research Associate",
+      "company": "ClinoGenesis Research Institute",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4502577865",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-20T09:39:03.473288",
+      "search_term": "clinical operations associate"
+    },
+    {
+      "title": "Publishing Specialist",
+      "company": "Biocon Biologics",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4501155968",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-20T09:40:02.841876",
+      "search_term": "regulatory affairs associate"
+    },
+    {
+      "title": "Sr. Associate- Regulatory (Food Technology)",
+      "company": "Vatatree Consulting",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4500950867",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-20T09:40:02.841876",
+      "search_term": "regulatory affairs associate"
+    }
+  ]
+}
