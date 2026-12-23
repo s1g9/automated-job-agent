@@ -1,0 +1,32 @@
+{
+  "search_date": "2026-12-23T10:35:54.785905",
+  "total_jobs": 2,
+  "jobs": [
+    {
+      "title": "Medical Associate",
+      "company": "Noora Health",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4505185402",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-23T10:35:05.644539",
+      "search_term": "clinical operations associate"
+    },
+    {
+      "title": "Publishing Specialist",
+      "company": "Biocon Biologics",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4501155968",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-23T10:35:21.401097",
+      "search_term": "regulatory affairs associate"
+    }
+  ]
+}
