@@ -1,0 +1,58 @@
+{
+  "search_date": "2026-12-27T10:37:12.485828",
+  "total_jobs": 4,
+  "jobs": [
+    {
+      "title": "Associate - Flow Distillation",
+      "company": "Merck Life Science",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4444967096",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-27T10:35:32.895930",
+      "search_term": "pharmaceutical operations associate"
+    },
+    {
+      "title": "Associate Clinical Data coordinator",
+      "company": "IQVIA",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4436042278",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-27T10:35:50.279357",
+      "search_term": "clinical operations associate"
+    },
+    {
+      "title": "Associate Clinical Data Manager - Operations",
+      "company": "Signant Health",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4488850591",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-27T10:35:50.279357",
+      "search_term": "clinical operations associate"
+    },
+    {
+      "title": "Medical Writing Specialist",
+      "company": "Zimmer Biomet",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4470313649",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-27T10:35:57.320229",
+      "search_term": "drug safety associate"
+    }
+  ]
+}
