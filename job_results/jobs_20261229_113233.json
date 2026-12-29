@@ -1,0 +1,58 @@
+{
+  "search_date": "2026-12-29T11:32:33.992954",
+  "total_jobs": 4,
+  "jobs": [
+    {
+      "title": "Downstream - Operator",
+      "company": "Biocon Biologics",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4505066274",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-29T11:27:20.477851",
+      "search_term": "pharmaceutical operations associate"
+    },
+    {
+      "title": "Clinical Trial Associate",
+      "company": "BIOMED Research Institute",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4505886012",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-29T11:28:30.804141",
+      "search_term": "clinical operations associate"
+    },
+    {
+      "title": "Medical Data Reviewer",
+      "company": "ICON Strategic Solutions",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4490107981",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-29T11:29:41.146896",
+      "search_term": "drug safety associate"
+    },
+    {
+      "title": "Bangalore Career Fair 21&22 November- Product Sustainability & Regulatory Affairs Operations Advisor",
+      "company": "ExxonMobil India Careers",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4482095072",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-29T11:32:01.732032",
+      "search_term": "regulatory affairs associate"
+    }
+  ]
+}
