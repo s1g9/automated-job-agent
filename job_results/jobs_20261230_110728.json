@@ -1,0 +1,45 @@
+{
+  "search_date": "2026-12-30T11:07:28.320451",
+  "total_jobs": 3,
+  "jobs": [
+    {
+      "title": "Associate Clinical Data coordinator",
+      "company": "IQVIA",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4436042278",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-30T11:03:23.110672",
+      "search_term": "clinical operations associate"
+    },
+    {
+      "title": "Scientist - Medical Review Physician",
+      "company": "ClinChoice",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4497412802",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-30T11:04:33.509632",
+      "search_term": "drug safety associate"
+    },
+    {
+      "title": "Sr. Associate, Clinical Research (Non-MD)",
+      "company": "Alcon",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4507074347",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2026-12-30T11:05:43.835907",
+      "search_term": "pharmacovigilance associate"
+    }
+  ]
+}
