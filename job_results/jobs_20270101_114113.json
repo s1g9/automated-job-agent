@@ -1,0 +1,45 @@
+{
+  "search_date": "2027-01-01T11:41:13.658864",
+  "total_jobs": 3,
+  "jobs": [
+    {
+      "title": "Regulatory Resource",
+      "company": "HealthMinds Consulting Pvt. Ltd",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4506725369",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2027-01-01T11:40:43.301500",
+      "search_term": "regulatory affairs associate"
+    },
+    {
+      "title": "Bangalore Career Fair 21&22 November- Product Sustainability & Regulatory Affairs Operations Advisor",
+      "company": "ExxonMobil India Careers",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4482095072",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2027-01-01T11:40:43.301500",
+      "search_term": "regulatory affairs associate"
+    },
+    {
+      "title": "Regulatory Reporting, Associate",
+      "company": "Deutsche Bank",
+      "location": "Bengaluru, Karnataka, India",
+      "salary": "Check job description",
+      "experience": "3-5 years",
+      "url": "https://www.linkedin.com/jobs/view/4507583806",
+      "source": "Linkedin",
+      "description": "",
+      "job_type": "None",
+      "scraped_date": "2027-01-01T11:40:43.301500",
+      "search_term": "regulatory affairs associate"
+    }
+  ]
+}
